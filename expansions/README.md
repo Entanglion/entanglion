@@ -37,3 +37,11 @@ _Translated by: Gabriel B. de Santana & Jorge A. de Araújo_
 The complete game in Brazilian Portuguese: rulebook, all text files, and printable board and kits. Developed as part of academic research on using Entanglion to teach quantum computing in Brazilian schools.
 
 [🇧🇷 Get the translated version](https://github.com/jorgearaujo81/tcc-gbl-entanglion-cq/tree/main/entanglion/entanglion-ptbr)
+
+
+### Entanglion: Italian version
+_Translated by: Nora (@Kaisatiello)_
+
+Italian translation of Entanglion.
+
+[🇮🇹 Get the translated version](https://github.com/Kaisatiello/Entanglion-Italian-Version)
