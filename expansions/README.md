@@ -30,3 +30,10 @@ Enjoy the game to its full details in Czech language. We translated not only the
 _Translated by: Kamil Chwastek (hfastek)_
 
 [🇵🇱 Get the translated version](https://github.com/hfastek/entanglion)
+
+### Entanglion: Brazilian Portuguese version
+_Translated by: Gabriel B. de Santana & Jorge A. de Araújo_
+
+The complete game in Brazilian Portuguese: rulebook, all text files, and printable board and kits. Developed as part of academic research on using Entanglion to teach quantum computing in Brazilian schools.
+
+[🇧🇷 Get the translated version](https://github.com/jorgearaujo81/tcc-gbl-entanglion-cq/tree/main/entanglion/entanglion-ptbr)
