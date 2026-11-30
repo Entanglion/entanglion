@@ -43,7 +43,7 @@ We have included a number of 3D models, some of which can be used in place of th
 | Centarious d6 die | Purple | 100% | Yes | No | Orient part with the number "1" face down on the printer bed |
 | Entanglion d8 die | Yellow | 100% | Yes | No | Orient part with the number "1" face down on the printer bed |
 
-> If you do not have access to a 3D printer, you may purchase the dice on Amazon ([Centarious binary d6](http://a.co/0cW7fsG), [Entanglion d8](http://a.co/aNyVaz9)), or repurpose appropriately-sided dice from other board games.
+> If you do not have access to a 3D printer, you may purchase the dice on Amazon ([Centarious binary d6](http://a.co/0cW7fsG), [Entanglion d8](https://www.amazon.com/s?k=d8+dice)), or repurpose appropriately-sided dice from other board games.
 
 ### Rule Book
 We have included the full-color version of the rule book in the game assets. However, it is possible that we may update the rules based on community feedback. The authoritative source of Entanglion rules will be maintained in the [online rulebook](../game), and any errata or rule clarifications will be documented on the [errata page](../game/Errata.md).
